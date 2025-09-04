@@ -1,4 +1,9 @@
+<<<<<<< HEAD
 border 2px color black
+=======
+background white 
+border 2px color red
+>>>>>>> development
 window
 
 
